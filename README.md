@@ -1,3 +1,3 @@
 # Mustafa Furkan Avcı
 
-Bilgisayar mühendisliği öğrencisiyim.
+Merhaba ben Furkan bilgisayar mühendisliği öğrencisiyim.
